@@ -14,12 +14,12 @@
 
 ## 🧑‍💻 About Me
 
-I'm a **Software Engineer and Data Scientist** with 5+ years of experience building and deploying AI-powered full-stack applications. Currently pursuing my **MSc in Data Science** in Germany, I sit at the intersection of research and production — turning LLM research into real-world systems.
+I'm a **Software Engineer and Data Scientist** with 4+ years of full-time industry experience, plus independent projects since 2023, building and deploying data pipelines, ML services and AI-powered full-stack applications. Currently pursuing my **MSc in Data Science** in Germany, I sit at the intersection of research and production — turning LLM research into real-world systems.
 
 - 🌍 Based in **Germany**
 - 🔭 Currently building **AI agents, RAG pipelines, and LLM-powered web apps**
 - 🧠 Deep interest in **NLP, Retrieval-Augmented Generation, and Agentic AI systems**
-- 🚀 5+ years deploying **ML models to production** at scale
+- 🚀 Shipped **production ML services** (computer vision, search, chatbots) on Azure
 - 💼 Open to **Werkstudent (working student) roles**, full-time roles, founding engineer positions, and freelance projects
 - ⚡ Also exploring **startup ideas in AI tooling**
 
