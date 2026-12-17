@@ -2,7 +2,7 @@
 
 # Hi there, I'm Rahul Sunil Radhika 👋
 
-### AI/ML Engineer · Full-Stack Developer · MSc Data Science @ Germany
+### Data & ML Engineer · LLM Apps & Full-Stack · MSc Data Science @ Germany
 
 [![Twitter Follow](https://img.shields.io/twitter/follow/srrahul3?logo=twitter&style=for-the-badge&color=0891b2&labelColor=1c1917)](https://www.twitter.com/srrahul3)
 [![GitHub Followers](https://img.shields.io/github/followers/officialsrrahul?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917)](https://www.github.com/officialsrrahul)
@@ -20,8 +20,8 @@ I'm a **Software Engineer and Data Scientist** with 5+ years of experience build
 - 🔭 Currently building **AI agents, RAG pipelines, and LLM-powered web apps**
 - 🧠 Deep interest in **NLP, Retrieval-Augmented Generation, and Agentic AI systems**
 - 🚀 5+ years deploying **ML models to production** at scale
-- 💼 Open to **full-time roles, founding engineer positions, and freelance projects**
-- ⚡ Also exploring **startup ideas in AI tooling and investment automation**
+- 💼 Open to **Werkstudent (working student) roles**, full-time roles, founding engineer positions, and freelance projects
+- ⚡ Also exploring **startup ideas in AI tooling**
 
 ---
 
@@ -83,5 +83,5 @@ I'm always open to interesting conversations about AI products, research collabo
 ---
 
 <div align="center">
-<sub>💡 Open to full-time roles · founding engineer positions · freelance AI/ML projects</sub>
+<sub>💡 Open to Werkstudent roles · full-time roles · founding engineer positions · freelance AI/ML projects</sub>
 </div>
